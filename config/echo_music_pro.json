@@ -1,0 +1,7 @@
+{
+  "package": "echo-music-pro",
+  "target": "Echo Music",
+  "version": "v1.1.3",
+  "arch": "x86_64",
+  "salt": "b46d87"
+}
